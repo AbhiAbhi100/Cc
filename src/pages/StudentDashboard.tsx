@@ -100,7 +100,7 @@ const StudentDashboard = () => {
             </div>
             <div>
               <h1 className="text-xl font-bold text-foreground">Student Portal</h1>
-              <p className="text-sm text-muted-foreground">Welcome back, Abhinav Singh!</p>
+              <p className="text-sm text-muted-foreground">Welcome back, Pragati Gupta!</p>
             </div>
           </div>
           <Button variant="outline" onClick={() => navigate('/')}>
@@ -120,12 +120,12 @@ const StudentDashboard = () => {
                   <span className="text-primary-foreground font-bold text-2xl">AS</span>
                 </div>
                 <div className="flex-1">
-                  <h2 className="text-2xl font-bold text-foreground">Abhinav singh</h2>
+                  <h2 className="text-2xl font-bold text-foreground">Pragati Gupta</h2>
                   <p className="text-muted-foreground mb-4">CS2024001 • Computer Science Engineering • 3rd Year</p>
                   <div className="grid md:grid-cols-3 gap-4">
                     <div>
                       <p className="text-sm text-muted-foreground">Current CGPA</p>
-                      <p className="text-lg font-semibold text-foreground">8</p>
+                      <p className="text-lg font-semibold text-foreground">9</p>
                     </div>
                     <div>
                       <p className="text-sm text-muted-foreground">Semester</p>

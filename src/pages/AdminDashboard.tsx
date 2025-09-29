@@ -9,6 +9,8 @@ import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
   PieChart, Pie, Cell
 } from "recharts";
+import { IndianRupee, IndianRupeeIcon } from 'lucide-react';
+
 
 
 // ========== Hostel Management ==========
@@ -171,7 +173,8 @@ const AnalyticsDashboard = ({ onClose }: { onClose: () => void }) => {
 import { 
   Users, 
   Building, 
-  DollarSign, 
+  DollarSign,
+  IndianRupee,
   TrendingUp, 
   UserPlus,
   Home,
@@ -186,11 +189,11 @@ const AdminDashboard = () => {
   const { toast } = useToast();
   const [showStudentForm, setShowStudentForm] = useState(false);
   const [students, setStudents] = useState([
-  { name: "Siddhi", id: "CS2024001", course: "Electronics", status: "active" },
-  { name: "Riddhi", id: "ME2024002", course: "Mechanical Eng.", status: "active" },
-  { name: "Abhinav singh", id: "EC2024003", course: "Computer Science", status: "active" },
-  { name: "Vikram Singh", id: "CS2024004", course: "Computer Science", status: "active" },
-  { name: "Deepti Kumari", id: "BT2024005", course: "Biotechnology", status: "pending" }
+  { name: "Rashi", id: "CS2024001", course: "Electronics", status: "active" },
+  { name: "Madhav", id: "ME2024002", course: "Mechanical Eng.", status: "active" },
+  { name: "Kavy", id: "EC2024003", course: "Computer Science", status: "active" },
+  { name: "Panav", id: "CS2024004", course: "Computer Science", status: "active" },
+  { name: "Mahi", id: "BT2024005", course: "Biotechnology", status: "pending" }
 
   ]);
 
@@ -321,7 +324,9 @@ const AdminDashboard = () => {
                     </div>
                   </div>
                   <div className="w-12 h-12 bg-warning/10 rounded-lg flex items-center justify-center">
-                    <DollarSign className="w-6 h-6 text-warning" />
+                    {/* <DollarSign className="w-6 h-6 text-warning" /> */}
+                    <IndianRupeeIcon className="w-6 h-6 text-warning" />
+
                   </div>
                 </div>
               </CardContent>
@@ -409,7 +414,9 @@ const AdminDashboard = () => {
                   className="w-full justify-start"
                   onClick={() => handleQuickAction('fee-reports')}
                 >
-                  <DollarSign className="w-4 h-4 mr-2" />
+                  {/* <DollarSign className="w-4 h-4 mr-2" /> */}
+                  <IndianRupeeIcon className="w-6 h-6" />
+
                   Fee Reports
                 </Button>
                 <Button 
@@ -441,7 +448,7 @@ const AdminDashboard = () => {
                 </div>
                 <div className="p-3 bg-primary/10 border border-primary/20 rounded-lg">
                   <p className="text-sm font-medium text-primary">New Applications</p>
-                  <p className="text-xs text-muted-foreground mt-1">12 pending reviews</p>
+                  <p className="text-xs text-muted-foreground mt-1">47 pending reviews</p>
                 </div>
               </CardContent>
             </Card>
